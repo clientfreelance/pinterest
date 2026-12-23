@@ -1,0 +1,60 @@
+{
+ "note": "Read from official pages on 2026-12-23",
+ "candidates": [
+  {
+   "name": "Automation software for Indian small businesses (Pabbly affiliate)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "30% recurring (20% one-time/lifetime), 365-day last-click cookie, minimum payout $50 or Rs 4500, 60-day maturation, refunds reversed, referral-source verification required. No rebates, coupon sites, Google or Bing ads.",
+     "url": "https://www.pabbly.com/terms-conditions/affiliate-program-terms-conditions/",
+     "source_type": "official",
+     "confidence": 0.9,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "topic": "payout_eligibility_india",
+     "claim": "Pays Indian affiliates by PayPal or INR bank transfer; invoice with PAN (GSTIN if registered); TDS deducted (terms say 2%, FAQ on the same page says 5%).",
+     "url": "https://www.pabbly.com/terms-conditions/affiliate-program-terms-conditions/",
+     "source_type": "official",
+     "confidence": 0.9,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Fashion and beauty roundups (Amazon Associates India)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "24-hour session; returns and cancellations excluded; links only on your own site; statement 'As an Amazon Associate I earn from qualifying purchases.' required. Category rates NOT verified: rate card needs sign-in.",
+     "url": "https://affiliate-program.amazon.in/help/operating/agreement",
+     "source_type": "official",
+     "confidence": 0.9,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "topic": "payout_eligibility_india",
+     "claim": "Indian agreement and law; NEFT paid about 60 days after month end, withheld below INR 1000; fees inclusive of GST.",
+     "url": "https://affiliate-program.amazon.in/help/operating/agreement",
+     "source_type": "official",
+     "confidence": 0.9,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Etsy digital and handmade finds (Etsy affiliate via Awin)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "Now run through Rakuten (not Awin). 30-day affiliate cookie, 7-day creator cookie; creators need 500 followers. Commission rate not stated on the help page. Supported languages include English. India eligibility not stated.",
+     "url": "https://help.etsy.com/hc/en-gb/articles/360000335987-The-Etsy-Affiliates-Programme-and-Creator-Collective",
+     "source_type": "official",
+     "confidence": 0.9,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  }
+ ]
+}
