@@ -1,0 +1,81 @@
+{
+ "note": "Demand and competition pass, 2026-12-23",
+ "candidates": [
+  {
+   "name": "Automation software for Indian small businesses (Pabbly affiliate)",
+   "evidence": [
+    {
+     "topic": "competition",
+     "claim": "G2 lists Pabbly at 29 reviews against Zapier 2,071 and Make 310.",
+     "url": "https://www.g2.com/compare/pabbly-vs-zapier-vs-integromat-by-celonis-make",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "topic": "demand",
+     "claim": "Vendor article says consumer companies generally do better on Pinterest than B2B. No Pinterest demand data for automation software found.",
+     "url": "https://shopify.com/pinterest",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "topic": "intent",
+     "claim": "Official page lists Connect Standard at $19/month monthly, from $14 billed longer (INR 1,799 / 1,138).",
+     "url": "https://www.pabbly.com/connect/",
+     "source_type": "official",
+     "confidence": 0.9,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Meal planning app affiliates",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "Directory lists Eat This Much at 35% of net revenue including renewals for up to 1 year.",
+     "url": "https://www.flexoffers.com/affiliate-programs/eat-this-much-us-affiliate-program/",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "topic": "program_terms",
+     "claim": "Workweek Lunch listed at 20% recurring, 30-day cookie, worldwide.",
+     "url": "https://tapfiliate.com/offers/workweek-lunch-affiliate-program/",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Garden planning printables",
+   "evidence": [
+    {
+     "topic": "demand",
+     "claim": "Agency summary of Pinterest Spring 2026 data: 'garden inspiration ideas' searches up 940%.",
+     "url": "https://almcorp.com/blog/pinterest-spring-2026-trend-report/",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Home organization and reset printables",
+   "evidence": [
+    {
+     "topic": "demand",
+     "claim": "Agency summary of Pinterest Spring 2026 data: 'fridge organization aesthetic' +375%, 'reset aesthetic' +200%.",
+     "url": "https://almcorp.com/blog/pinterest-spring-2026-trend-report/",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  }
+ ]
+}
