@@ -1,0 +1,193 @@
+{
+ "note": "SYNTHETIC sandbox data",
+ "candidates": [
+  {
+   "name": "SYNTHETIC niche A",
+   "evidence": [
+    {
+     "ref": "s1",
+     "topic": "demand",
+     "claim": "SYNTHETIC demand",
+     "url": "https://example.invalid/s1",
+     "source_type": "synthetic",
+     "confidence": 1.0,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "ref": "s2",
+     "topic": "program_terms",
+     "claim": "SYNTHETIC program_terms",
+     "url": "https://example.invalid/s2",
+     "source_type": "synthetic",
+     "confidence": 1.0,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "ref": "s3",
+     "topic": "payout_eligibility_india",
+     "claim": "SYNTHETIC payout_eligibility_india",
+     "url": "https://example.invalid/s3",
+     "source_type": "synthetic",
+     "confidence": 1.0,
+     "retrieved_on": "2026-12-23"
+    }
+   ],
+   "ratings": {
+    "demand": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "intent": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "monetization": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "competition_gap": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "content_simplicity": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "automation": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "growth": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "evidence_confidence": {
+     "value": 8,
+     "evidence": [
+      "s1"
+     ]
+    }
+   },
+   "risks": [],
+   "economics": {
+    "impressions": 200000,
+    "outbound_ctr": 0.01,
+    "merchant_ctr": 0.3,
+    "conversion_rate": 0.03,
+    "commission_usd": 12,
+    "reversal_rate": 0.1,
+    "fee_rate": 0.03,
+    "content_cost_usd": 20,
+    "infra_cost_usd": 10
+   }
+  },
+  {
+   "name": "SYNTHETIC niche B",
+   "evidence": [
+    {
+     "ref": "s1",
+     "topic": "demand",
+     "claim": "SYNTHETIC demand",
+     "url": "https://example.invalid/s1",
+     "source_type": "synthetic",
+     "confidence": 1.0,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "ref": "s2",
+     "topic": "program_terms",
+     "claim": "SYNTHETIC program_terms",
+     "url": "https://example.invalid/s2",
+     "source_type": "synthetic",
+     "confidence": 1.0,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "ref": "s3",
+     "topic": "payout_eligibility_india",
+     "claim": "SYNTHETIC payout_eligibility_india",
+     "url": "https://example.invalid/s3",
+     "source_type": "synthetic",
+     "confidence": 1.0,
+     "retrieved_on": "2026-12-23"
+    }
+   ],
+   "ratings": {
+    "demand": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "intent": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "monetization": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "competition_gap": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "content_simplicity": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "automation": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "growth": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    },
+    "evidence_confidence": {
+     "value": 5,
+     "evidence": [
+      "s1"
+     ]
+    }
+   },
+   "risks": [],
+   "economics": {
+    "impressions": 200000,
+    "outbound_ctr": 0.01,
+    "merchant_ctr": 0.3,
+    "conversion_rate": 0.03,
+    "commission_usd": 2,
+    "reversal_rate": 0.1,
+    "fee_rate": 0.03,
+    "content_cost_usd": 20,
+    "infra_cost_usd": 10
+   }
+  }
+ ]
+}

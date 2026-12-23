@@ -1,0 +1,97 @@
+{
+ "note": "Seed leads from one bounded research pass on 2026-12-23. Search summaries only; official pages were blocked by the session network, so nothing here is verified. No ratings or economics.",
+ "candidates": [
+  {
+   "name": "Bean-based recipe resources",
+   "evidence": [
+    {
+     "topic": "demand",
+     "claim": "Pinterest Predicts 2027 coverage names bean-based recipes as a headline trend.",
+     "url": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/",
+     "source_type": "search_summary",
+     "confidence": 0.4,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Grown-up sleepover party kits",
+   "evidence": [
+    {
+     "topic": "demand",
+     "claim": "Pinterest Predicts 2027 coverage names grown-up sleepovers as a headline trend.",
+     "url": "https://www.adweek.com/brand-marketing/pinterest-predicts-a-2027-of-beans-glitter-and-grown-up-sleepovers-ulta-and-diet-coke-are-in/",
+     "source_type": "search_summary",
+     "confidence": 0.4,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Automation software for Indian small businesses (Pabbly affiliate)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "Pabbly advertises 30% recurring commission, paid monthly.",
+     "url": "https://www.pabbly.com/subscriptions/affiliates/",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    },
+    {
+     "topic": "payout_eligibility_india",
+     "claim": "Pabbly's affiliate page says commissions can be paid to PayPal or an Indian bank account.",
+     "url": "https://www.pabbly.com/affiliate-program",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Craft fonts and design assets (Creative Fabrica affiliate)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "Localized official pages list a 25% commission; exact scope differs between sources.",
+     "url": "https://www.creativefabrica.com/affiliates/",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ],
+   "risks": [
+    "ip_risk"
+   ]
+  },
+  {
+   "name": "Etsy digital and handmade finds (Etsy affiliate via Awin)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "Etsy runs its program through Awin; secondary sources report 4% commission and a 30-day cookie. India eligibility not found.",
+     "url": "https://help.etsy.com/hc/en-gb/articles/360000335987-The-Affiliate-Programme",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "Fashion and beauty roundups (Amazon Associates India)",
+   "evidence": [
+    {
+     "topic": "program_terms",
+     "claim": "Secondary sources report about 7.5% apparel and 8% beauty, 24-hour cookie; sources conflict.",
+     "url": "https://echai.ventures/startingup/r/associates-program-advertising-fee-schedule-amazon-india--t5-su-growth-r095",
+     "source_type": "search_summary",
+     "confidence": 0.3,
+     "retrieved_on": "2026-12-23"
+    }
+   ],
+   "risks": [
+    "excessive_competition"
+   ]
+  }
+ ]
+}
