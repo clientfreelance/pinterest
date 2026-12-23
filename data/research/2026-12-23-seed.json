@@ -65,11 +65,11 @@
    ]
   },
   {
-   "name": "Etsy digital and handmade finds (Etsy affiliate via Awin)",
+   "name": "Etsy digital and handmade finds (Etsy affiliate via Rakuten)",
    "evidence": [
     {
      "topic": "program_terms",
-     "claim": "Etsy runs its program through Awin; secondary sources report 4% commission and a 30-day cookie. India eligibility not found.",
+     "claim": "Secondary sources (outdated: they name Awin) report 4% commission and a 30-day cookie. India eligibility not found.",
      "url": "https://help.etsy.com/hc/en-gb/articles/360000335987-The-Affiliate-Programme",
      "source_type": "search_summary",
      "confidence": 0.3,
